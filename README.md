@@ -1,9 +1,9 @@
-# Plum — AM Renewal & CD-Health Prep Copilot (`Problem A + C`)
+# B2B Account-Ops, Pipeline Prep & Renewal Copilot
 
 > **© 2026 Samarth Lahoti. All Rights Reserved — Portfolio Evaluation Showcase Only.**  
 > *No open-source license is granted. Public artifacts (architecture docs, data schemas, visual proofs, and sample outputs) are shared solely for hiring evaluation. Full importable `n8n` workflow JSON, deterministic calculation source code, and prompt templates are maintained in a private repository and available for live interactive demonstration during interviews.*
 
-Built specifically for **Plum (`AI Builder — Account Management`)**, this operations copilot eliminates repetitive data pulls, ledger reconciliations, renewal prep, and follow-up drafting across Indian B2B Group Health Insurance (GHI) Account Management Pods using **`n8n` + Gemini 3.x Flash Structured JSON + Google Sheets + Looker Studio**.
+Originally built as a production prototype for B2B Group Health Insurance (GHI) Account Management teams, this operations copilot retires repetitive data pulls, ledger reconciliations, pre-call brief writing, and follow-up drafting using **`n8n` + Gemini 3.x Flash Structured JSON + Google Sheets + Looker Studio**.
 
 ---
 
@@ -76,7 +76,7 @@ flowchart LR
 * **5-Step Fiduciary Decomposition (IRDAI Brokers Regulations 2018):** Separates **Headline ICR** from **Negotiable Core ICR** by stripping non-recurring *"Lightning-Strike"* shock outliers (`₹26.3L` on `NexaLogix GCC`), exited-employee claims (`₹4.4L`), and 50% of stale `>60d` O/S reserve padding (`₹5.2L`)—moving `NexaLogix` from **`146.77%` Headline ICR down to `63.82%` Core ICR** while isolating **`79.45%` Parental cohort bleed**.
 * **Dual-Sided Outputs + Pre-QBR Escalation Gate:**
   * **Output C1:** Insurer Underwriter actuarial pushback brief.
-  * **Output C2:** CFO/HR 3-Option Renewal Menu (1. Market-RFQ same cover, 2. Surgical bleed-cohort control, 3. Base + Corporate Buffer + Voluntary Super Top-up + Plum Preventive Checkups/Telehealth), alongside open P0/P1 ticket alerts (`4` urgent escalations surfaced).
+  * **Output C2:** CFO/HR 3-Option Renewal Menu (1. Market-RFQ same cover, 2. Surgical bleed-cohort control, 3. Base + Corporate Buffer + Voluntary Super Top-up + Employer Preventive Checkups/Telehealth), alongside open P0/P1 ticket alerts (`4` urgent escalations surfaced).
 
 ---
 
